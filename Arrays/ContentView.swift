@@ -7,18 +7,38 @@
 
 import SwiftUI
 
-struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
+var score = 0           // variable, data type is Int
+let acceleration = 9.8  // constant, data type is Double
+
+struct Person {
+    
+    // MARK: Stored properties
+    let age: Int
+    let hairColour: String
+    let name: String
+    let height: Double
+    let mass: Double
+    let houseNames = ["Matthews", "Uplands", "Cooper", "Moodie"]
+        let firstHouse = "Matthews"
+        let secondHouse = "Uplands"
+        let thirdHouse = "Cooper"
+        let fourthHouse = "Moodie"
+
+    
 }
 
-#Preview {
-    ContentView()
-}
+let joyce = Person(
+    age: 16,
+    hairColour: "black",
+    name: "Joyce",
+    height: 160,
+    mass: 58
+)
+ 
+let mrGordon = Person(
+    age: 46,
+    hairColour: "orange",
+    name: "Gordon",
+    height: 180,
+    mass: 78
+)
